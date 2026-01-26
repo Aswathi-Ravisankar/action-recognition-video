@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+dummy_dataset/
+train/
+val/
+test/
+checkpoints/
+*.pth.tar
+*.avi
+*.csv
+.DS_Store
